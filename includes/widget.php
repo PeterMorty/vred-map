@@ -80,6 +80,24 @@ class VRED_Map_Standalone_Widget extends Widget_Base {
 			'default' => 15
 		]);
 
+		$this->add_control('map_appearance', [
+			'label' => __('Appearance', 'vred-map'),
+			'type' => Controls_Manager::SELECT,
+			'default' => 'default',
+			'options' => [
+				'default' => __('Default', 'vred-map'),
+				'grayscale' => __('Grayscale', 'vred-map'),
+				'soft' => __('Soft', 'vred-map'),
+				'dark' => __('Dark', 'vred-map'),
+				'contrast' => __('Contrast', 'vred-map'),
+				'muted' => __('Muted', 'vred-map'),
+				'warm' => __('Warm', 'vred-map'),
+				'cool' => __('Cool', 'vred-map'),
+				'sepia' => __('Sepia', 'vred-map'),
+				'blueprint' => __('Blueprint', 'vred-map')
+			]
+		]);
+
 		$this->add_control('scroll_wheel_zoom', [
 			'label' => __('Mouse wheel zoom', 'vred-map'),
 			'type' => Controls_Manager::SWITCHER,
@@ -178,6 +196,11 @@ class VRED_Map_Standalone_Widget extends Widget_Base {
 		$latitude = (float) $latitude;
 		$longitude = (float) $longitude;
 		$zoom = max(1, min(19, (int) ($settings['zoom'] ?? 15)));
+		$appearance = (string) ($settings['map_appearance'] ?? 'default');
+
+		if (! in_array($appearance, ['default', 'grayscale', 'soft', 'dark', 'contrast', 'muted', 'warm', 'cool', 'sepia', 'blueprint'], true)) {
+			$appearance = 'default';
+		}
 		$label = sanitize_text_field($settings['label'] ?? '') ?: __('Location map', 'vred-map');
 		$link_settings = is_array($settings['marker_link'] ?? null) ? $settings['marker_link'] : [];
 		$link = esc_url_raw($link_settings['url'] ?? '', ['http', 'https']);
@@ -198,7 +221,7 @@ class VRED_Map_Standalone_Widget extends Widget_Base {
 
 		$external_map = sprintf('https://www.openstreetmap.org/?mlat=%1$s&mlon=%2$s#map=%3$d/%1$s/%2$s', $latitude, $longitude, $zoom);
 		?>
-		<div class="vred-map">
+		<div class="vred-map vred-map--appearance-<?php echo esc_attr($appearance); ?>">
 			<div class="vred-map__canvas" role="region" aria-label="<?php echo esc_attr($label); ?>" data-vred-map="<?php echo esc_attr(wp_json_encode($config)); ?>"></div>
 			<a class="vred-map__fallback" href="<?php echo esc_url($external_map); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Open map in OpenStreetMap', 'vred-map'); ?></a>
 		</div>

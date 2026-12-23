@@ -2,7 +2,7 @@
 /**
  * Plugin Name: VRED Map
  * Description: A standalone OpenStreetMap widget for Elementor.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: VRED
  * Author URI: https://viviendoenred.com
  * Text Domain: vred-map
@@ -16,7 +16,7 @@ if (! defined('ABSPATH')) {
 	exit;
 }
 
-define('VRED_MAP_VERSION', '1.0.0');
+define('VRED_MAP_VERSION', '1.1.0');
 define('VRED_MAP_URL', plugin_dir_url(__FILE__));
 
 add_action('init', static function () {

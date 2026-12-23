@@ -1,5 +1,5 @@
 msgid ""
-msgstr "Project-Id-Version: VRED Map 1.0.0\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: VRED Map 1.1.0\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "Bounce"
 msgstr "Rebote"
@@ -60,3 +60,36 @@ msgstr "VRED Map"
 
 msgid "Zoom"
 msgstr "Zoom"
+
+msgid "Appearance"
+msgstr "Apariencia"
+
+msgid "Default"
+msgstr "Por defecto"
+
+msgid "Grayscale"
+msgstr "Escala de grises"
+
+msgid "Soft"
+msgstr "Suave"
+
+msgid "Dark"
+msgstr "Oscuro"
+
+msgid "Contrast"
+msgstr "Contraste"
+
+msgid "Muted"
+msgstr "Apagado"
+
+msgid "Warm"
+msgstr "Cálido"
+
+msgid "Cool"
+msgstr "Frío"
+
+msgid "Sepia"
+msgstr "Sepia"
+
+msgid "Blueprint"
+msgstr "Plano azul"
