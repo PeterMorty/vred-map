@@ -1,0 +1,62 @@
+msgid ""
+msgstr "Project-Id-Version: VRED Map 1.0.0\nLanguage: es_ES\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "Bounce"
+msgstr "Rebote"
+
+msgid "Custom marker image"
+msgstr "Imagen personalizada del marcador"
+
+msgid "Enter valid latitude and longitude in the widget settings."
+msgstr "Introduce una latitud y una longitud válidas en los ajustes del widget."
+
+msgid "Height"
+msgstr "Altura"
+
+msgid "Latitude"
+msgstr "Latitud"
+
+msgid "Leave empty to use the built-in pin."
+msgstr "Déjalo vacío para usar el marcador incluido."
+
+msgid "Location"
+msgstr "Ubicación"
+
+msgid "Location map"
+msgstr "Mapa de ubicación"
+
+msgid "Location name"
+msgstr "Nombre de la ubicación"
+
+msgid "Longitude"
+msgstr "Longitud"
+
+msgid "Marker"
+msgstr "Marcador"
+
+msgid "Marker animation"
+msgstr "Animación del marcador"
+
+msgid "Marker link (optional)"
+msgstr "Enlace del marcador (opcional)"
+
+msgid "Mouse wheel zoom"
+msgstr "Zoom con la rueda del ratón"
+
+msgid "Open map in OpenStreetMap"
+msgstr "Abrir mapa en OpenStreetMap"
+
+msgid "Pin color"
+msgstr "Color del marcador"
+
+msgid "Pin size"
+msgstr "Tamaño del marcador"
+
+msgid "Static"
+msgstr "Estático"
+
+msgid "VRED Map"
+msgstr "VRED Map"
+
+msgid "Zoom"
+msgstr "Zoom"

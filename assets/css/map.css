@@ -1,0 +1,89 @@
+.vred-map {
+	--vred-map-pin-color: #968d86;
+	--vred-map-pin-size: 40px;
+	position: relative;
+	isolation: isolate
+}
+
+.vred-map__canvas {
+	width: 100%;
+	height: 400px;
+	background: #f2f1f0
+}
+
+.vred-map__fallback {
+	position: absolute;
+	z-index: 490;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	padding: 10px 16px;
+	background: #fff;
+	color: #1c1e23;
+	text-align: center;
+	box-shadow: 0 2px 6px #0002
+}
+
+.vred-map__fallback[hidden] {
+	display: none
+}
+
+.vred-map .leaflet-marker-icon.vred-map__marker {
+	background: transparent;
+	border: 0
+}
+
+.vred-map__marker-anchor {
+	position: absolute;
+	bottom: 0;
+	left: 50%;
+	transform: translateX(-50%);
+	display: flex;
+	align-items: flex-end;
+	justify-content: center;
+	width: max(44px, var(--vred-map-pin-size));
+	height: max(44px, var(--vred-map-pin-size))
+}
+
+.vred-map__pin {
+	display: block;
+	width: var(--vred-map-pin-size);
+	height: var(--vred-map-pin-size);
+	color: var(--vred-map-pin-color);
+	line-height: 0;
+	flex: none
+}
+
+.vred-map__pin > svg,
+.vred-map__pin > img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain
+}
+
+.vred-map__pin--bounce {
+	animation: vred-map-bounce 1.2s ease-in-out infinite
+}
+
+@keyframes vred-map-bounce {
+	0%,
+	100% {
+		transform: translateY(0)
+	}
+
+	50% {
+		transform: translateY(-12px)
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vred-map__pin--bounce {
+		animation: none
+	}
+}
+
+.vred-map__marker-anchor:focus-visible {
+	outline: 2px solid #1c1e23;
+	outline-offset: 3px
+}
